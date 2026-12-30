@@ -1,6 +1,13 @@
 cookbook-rb-secor CHANGELOG
 ===============
 
+## 0.0.7
+
+  - Miguel Negrón
+    - [6f3a351] Merge pull request #11 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [dc56e6b] Update the pinned actions to their Node 24 versions
+
 ## 0.0.6
 
   - Miguel Negrón
