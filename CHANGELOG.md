@@ -1,6 +1,13 @@
 cookbook-rb-secor CHANGELOG
 ===============
 
+## 0.0.6
+
+  - Miguel Negrón
+    - [3cd049b] Merge pull request #7 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [b316595] Pin the CI tools and restrict the workflow token
+
 ## 0.0.5
 
   - Miguel Negrón
