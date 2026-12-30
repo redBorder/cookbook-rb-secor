@@ -1,6 +1,13 @@
 cookbook-rb-secor CHANGELOG
 ===============
 
+## 0.0.8
+
+  - Miguel Negrón
+    - [c47368d] Merge pull request #12 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [20bfe54] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 0.0.7
 
   - Miguel Negrón
